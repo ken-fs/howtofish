@@ -82,9 +82,9 @@ export default function MultiplayerPage() {
           <Link href="/console/">porting the game to consoles</Link> &ldquo;in the
           coming months&rdquo;. They haven&rsquo;t said which consoles, or whether
           console and PC players will share lobbies. So crossplay is unconfirmed until
-          they do.
+          they do. The latest Steam news (patch 1.1.3 and the posts after it) doesn&rsquo;t mention crossplay.
         </p>
-        <VerifiedStamp date="November 7, 2026" />
+        <VerifiedStamp date="November 29, 2026" />
       </header>
 
       <section className="space-y-3">

@@ -32,7 +32,7 @@ const FAQS: { q: string; a: string }[] = [
   },
   {
     q: "How long is How to Fish to beat?",
-    a: "The developer hasn't published an official length, so we won't guess a number. For context: only about 41% of players have the 'finish the game' achievement, and a sub-1-hour speedrun (the 'Bean' achievement) is rare at ~2.6%. It's a short, punchy game rather than a long grind.",
+    a: "It's a short game, but the developer hasn't published an official length, so we won't guess an hour count. A full run can be done in under 1 hour: that's the 'Bean' achievement (fresh save on Easy), and only about 2.6% of players have it. Only about 41% of players have the 'finish the game' achievement, so most people take longer.",
   },
   {
     q: "Is How to Fish worth it?",
