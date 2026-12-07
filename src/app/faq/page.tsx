@@ -19,6 +19,10 @@ const FAQS: { q: string; a: string }[] = [
     a: "PC only, on Steam - $7.99, Windows 10+ (64-bit). A console port is announced but has no date yet; the platforms page has the details.",
   },
   {
+    q: "How do I play How to Fish on Steam?",
+    a: "Buy it on the Steam store (app 4001890) for $7.99, install it, and press Play. It's Windows only, and there's no free version. In game, you cast your rod, reel the creature in, kill it and sell it. The beginner guide on this site covers the first hour.",
+  },
+  {
     q: "How much does How to Fish cost?",
     a: "It is $7.99 on Steam. There is no free version and no demo currently listed.",
   },
@@ -77,7 +81,7 @@ export default function FaqPage() {
           </SonarPanel>
         ))}
       </div>
-          <p className="text-sm text-dim">More help: <a href="/multiplayer/">split-screen answer, crossplay &amp; co-op setup</a>, <a href="/console/">platforms</a> and <a href="/fixes/">fixes &amp; errors</a>.</p>
+          <p className="text-sm text-dim">More help: <a href="/beginner-guide/">beginner guide</a>, <a href="/multiplayer/">split-screen answer, crossplay &amp; co-op setup</a>, <a href="/console/">platforms</a> and <a href="/fixes/">fixes &amp; errors</a>.</p>
 </article>
   );
 }
