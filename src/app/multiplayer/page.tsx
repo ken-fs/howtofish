@@ -41,9 +41,9 @@ const faq = [
 ];
 
 export const metadata: Metadata = buildMeta({
-  title: "Is How to Fish Crossplay? Not Yet - Co-op & Console Status",
+  title: "How to Fish Crossplay: Is There Split Screen or Online Co-op?",
   description:
-    "No crossplay yet: How to Fish is PC-only on Steam. A console port was announced Oct 12, 2026, but crossplay isn't confirmed. Co-op invite steps and lobby fixes.",
+    "Steam lists online co-op for up to 4 players, but no crossplay or split screen. See how to invite friends and fix lobby problems.",
   path: "/multiplayer/",
 });
 
@@ -67,27 +67,24 @@ export default function MultiplayerPage() {
       <Breadcrumbs label="Co-op" path="/multiplayer/" />
       <header className="space-y-3">
         <Heading as="h1" color="lure" className="text-3xl sm:text-4xl">
-          Is How to Fish Crossplay? Not Yet (PC Only)
+          How to Fish Crossplay: Can You Play Split Screen?
         </Heading>
         <p className="text-fg">
           <strong>
-            No, How to Fish isn&rsquo;t crossplay yet. It&rsquo;s only on PC
-            (Steam), so every player is already on the same platform.
+            Steam lists online co-op for up to four players, but no crossplay or split screen.
           </strong>{" "}
-          There&rsquo;s nothing to switch on. Anyone with the game on Steam can join
-          your co-op lobby.
+          If you both play on Steam, send a lobby invite. You don&rsquo;t need a crossplay setting.
         </p>
         <p className="text-fg">
           That may change. On October 12, 2026 the developers said they&rsquo;re{" "}
           <Link href="/console/">porting the game to consoles</Link> &ldquo;in the
           coming months&rdquo;. They haven&rsquo;t said which consoles, or whether
-          console and PC players will share lobbies. So crossplay is unconfirmed until
-          they do. The latest Steam news (patch 1.1.3 and the posts after it) doesn&rsquo;t mention crossplay.
+          console and PC players will share lobbies. The <a href="https://store.steampowered.com/app/4001890/">Steam store</a> lists Windows and online co-op, not cross-platform multiplayer.
         </p>
         <VerifiedStamp date="November 29, 2026" />
       </header>
 
-      <section className="space-y-3">
+      <section id="split-screen" className="space-y-3">
         <Heading color="sonar" className="text-xl sm:text-2xl">Is How to Fish split screen?</Heading>
         <SonarPanel className="space-y-2 text-fg">
           <p>
@@ -95,9 +92,8 @@ export default function MultiplayerPage() {
             co-op and no LAN mode either. Co-op is online only, for up to 4 players.
           </p>
           <p>
-            Each friend needs their own copy on Steam and their own PC (or Steam Deck).
-            Steam Remote Play Together is a Steam feature, not a game mode, and
-            we haven&rsquo;t confirmed it works with this game.
+            Two controllers on one PC won&rsquo;t let a friend join. Steam lists full controller support,
+            but that just means you can play with a controller. For co-op, use separate PCs.
           </p>
         </SonarPanel>
       </section>
