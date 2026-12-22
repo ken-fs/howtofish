@@ -41,9 +41,9 @@ const faq = [
 ];
 
 export const metadata: Metadata = buildMeta({
-  title: "How to Fish Crossplay: Is There Split Screen or Online Co-op?",
+  title: "How to Fish Crossplay, Split Screen & Co-op (PC / PS5 / Deck)",
   description:
-    "Steam lists online co-op for up to 4 players, but no crossplay or split screen. See how to invite friends and fix lobby problems.",
+    "Is How to Fish crossplay or split screen? No crossplay (PC/Steam only) and no split screen, but online co-op supports 1-4 players including Steam Deck.",
   path: "/multiplayer/",
 });
 

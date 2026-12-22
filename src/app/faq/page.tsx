@@ -6,9 +6,9 @@ import { SITE } from "@/lib/site";
 import { LAST_CHECKED } from "@/data/game";
 
 export const metadata: Metadata = buildMeta({
-  title: "How to Fish FAQ — Price, Length, Roblox vs Fisch & Worth It",
+  title: "How to Fish Steam FAQ: Price ($7.99), Length, Console & Co-op",
   description:
-    "Quick answers about the Steam game How to Fish: how much it costs, how long it takes to beat, whether it's the Roblox game, and if it's worth $7.99.",
+    "Fast answers about How to Fish on Steam: $7.99 price, ~1 hr speedrun vs normal length, no console version yet, co-op (1-4), and why it isn't Roblox Fisch.",
   path: "/faq/",
 });
 

@@ -5,9 +5,9 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { GAME_VERSION } from "@/data/game";
 
 export const metadata: Metadata = buildMeta({
-  title: `How to Fish Patch Notes & Updates (v${GAME_VERSION})`,
+  title: `How to Fish New Update & Patch Notes (v${GAME_VERSION} Latest)`,
   description:
-    "Track How to Fish updates and patch notes. The current version, notable changes that affect achievements and strategy, and how to check which version you're on.",
+    `Latest How to Fish update (v${GAME_VERSION}): Fishipedia bait hints, v1.1.2 reload rebinding, and the v1.1.0 Islet Update (new weapon, mini islands & boss).`,
   path: "/updates/",
 });
 

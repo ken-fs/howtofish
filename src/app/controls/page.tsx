@@ -5,9 +5,9 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { LAST_CHECKED } from "@/data/game";
 
 export const metadata: Metadata = buildMeta({
-  title: "How to Fish - Controls & Keybinds (PC / Controller)",
+  title: "How to Fish Controls & Keybinds: PC, Rebinding & Controller",
   description:
-    "The controls for How to Fish on Steam: movement, how to catch and sell, inspect values, switch weapons, open the collection - plus the truth about controller support.",
+    "Full How to Fish controls on PC (Steam): movement, catch/sell fish, inspect values, Tab collection, weapon swap, reload rebinding, and controller support.",
   path: "/controls/",
 });
 
@@ -20,13 +20,43 @@ const CONTROLS: { action: string; key: string; note?: string }[] = [
   { action: "Interact / pick up", key: "Interact key", note: "Grab creatures and items." },
   { action: "Inspect value", key: "Inspect key", note: "Check what a creature sells for before you sell it." },
   { action: "Switch weapon", key: "Number keys 1-9", note: "Switching auto-drops the fish you're holding." },
+  { action: "Reload", key: "Rebindable (v1.1.2+)", note: "Added as a rebindable key in the v1.1.2 Islet clean-up patch." },
   { action: "Open collection", key: "Tab", note: "The Fishipedia / creature collection view." },
   { action: "Eat", key: "Eat key", note: "Restore hunger - watch the hunger/grill system." },
 ];
 
+const CONTROLS_FAQ = [
+  {
+    q: "How do you sell fish in How to Fish?",
+    a: "There is no sell button. Pick up the creature and throw it into the shopkeeper's mouth. Use the Inspect key first if you want to check its value before selling.",
+  },
+  {
+    q: "Can you rebind controls and keybinds in How to Fish?",
+    a: "Yes, several controls can be rebound in Settings, including Reload (added in patch 1.1.2). For rod-specific inputs like Tranquility Rod, check Settings → Controls or use Steam Input if an action isn't listed.",
+  },
+  {
+    q: "Does How to Fish have official controller support?",
+    a: "No. Steam lists no official controller support. Mouse and keyboard are strongly recommended, though Steam Input can map a gamepad if you prefer.",
+  },
+];
+
 export default function ControlsPage() {
+  const faqLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: CONTROLS_FAQ.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
+
   return (
     <article className="space-y-8">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }}
+      />
       <Breadcrumbs label="Controls" path="/controls/" />
       <header className="space-y-3">
         <Heading as="h1" color="lure" className="text-3xl sm:text-4xl">
