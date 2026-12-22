@@ -53,12 +53,18 @@ export default function UpdatesPage() {
           We track the changes that actually matter here.
         </p>
         <p className="text-fg">
+          <strong>Latest news (Dec 18, 2026):</strong> How to Fish is a{" "}
+          <strong>2026 Steam Awards finalist</strong> (&ldquo;Better With Friends&rdquo;)
+          and launched a 38% Steam sale alongside soundtrack/merch news. No newer gameplay
+          patch has replaced v{GAME_VERSION} yet.
+        </p>
+        <p className="text-fg">
           <strong>What&rsquo;s next:</strong> on October 12, 2026 the devs said
           they&rsquo;re working on a bigger content update,{" "}
           <a href="/console/">console ports</a> and bug fixes &ldquo;in the coming
           months&rdquo;. No dates yet.
         </p>
-        <VerifiedStamp date="November 7, 2026" />
+        <VerifiedStamp date="December 22, 2026" />
       </header>
 
       <section className="space-y-3">

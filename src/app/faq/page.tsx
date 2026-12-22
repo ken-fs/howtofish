@@ -24,7 +24,7 @@ const FAQS: { q: string; a: string }[] = [
   },
   {
     q: "How much does How to Fish cost?",
-    a: "It is $7.99 on Steam. There is no free version and no demo currently listed.",
+    a: "It is $7.99 regularly on Steam (and occasionally discounted during sales, such as the December 2026 38% off promotion). There is no free version and no demo currently listed.",
   },
   {
     q: "Is How to Fish multiplayer / co-op?",
@@ -40,7 +40,7 @@ const FAQS: { q: string; a: string }[] = [
   },
   {
     q: "Is How to Fish worth it?",
-    a: "Reception is strong - Overwhelmingly Positive with 95% of 57,000+ reviews. It's a cheap, chaotic co-op comedy game that blew up through streamers. If you like short physics-based games to play with friends, $7.99 is an easy yes.",
+    a: "Reception is strong - Overwhelmingly Positive with 95% of 57,000+ reviews, and a 2026 Steam Awards finalist in 'Better With Friends'. It's a cheap, chaotic co-op comedy game that blew up through streamers. If you like short physics-based games to play with friends, $7.99 (or less on sale) is an easy yes.",
   },
 ];
 

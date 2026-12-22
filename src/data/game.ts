@@ -19,9 +19,13 @@
  * achievements that are NOT in the tables below yet. Oct 12 post announced
  * console ports (no platforms/date). LAST_CHECKED left as-is because the
  * tables below were not re-verified against 1.1.x.
+ * Dec 22 2026: Steam news API re-checked — v1.1.3 remains the latest gameplay
+ * patch; Dec 18 announcements highlight a 38% Steam sale and 2026 Steam Awards
+ * finalist nomination ("Better With Friends"). Tables below still omit unnamed
+ * 1.1.0 Islet Update additions.
  */
 
-export const LAST_CHECKED = "September 26, 2026";
+export const LAST_CHECKED = "December 22, 2026";
 export const GAME_VERSION = "1.1.3";
 
 /** Rod lure tier = the catch/rarity ladder (cheaper lure = common). */
