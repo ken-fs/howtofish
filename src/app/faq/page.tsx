@@ -36,7 +36,7 @@ const FAQS: { q: string; a: string }[] = [
   },
   {
     q: "How long is How to Fish to beat?",
-    a: "It's a short game, but the developer hasn't published an official length, so we won't guess an hour count. A full run can be done in under 1 hour: that's the 'Bean' achievement (fresh save on Easy), and only about 2.6% of players have it. Only about 41% of players have the 'finish the game' achievement, so most people take longer.",
+    a: "Steam doesn't list an average time to finish. The one-hour target is for the Bean challenge, not a typical first run. Steam lists Save Anytime, so you can split the game across sessions.",
   },
   {
     q: "Is How to Fish worth it?",
@@ -79,7 +79,7 @@ export default function FaqPage() {
             <h2 className="display text-lg glow-sonar">{f.q}</h2>
             <p className="text-fg">{f.a}</p>
             {f.q === "Is How to Fish multiplayer / co-op?" && (
-              <a href="/multiplayer/#split-screen">Check if you can share one PC and how to invite friends.</a>
+              <a href="/multiplayer/#split-screen">See the co-op setup and Steam invite steps.</a>
             )}
           </SonarPanel>
         ))}

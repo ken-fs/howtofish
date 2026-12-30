@@ -41,9 +41,9 @@ const faq = [
 ];
 
 export const metadata: Metadata = buildMeta({
-  title: "How to Fish Crossplay, Split Screen & Co-op (PC / PS5 / Deck)",
+  title: "Is How to Fish Split Screen? Online Co-op & Crossplay on Steam",
   description:
-    "Is How to Fish crossplay or split screen? No crossplay (PC/Steam only) and no split screen, but online co-op supports 1-4 players including Steam Deck.",
+    "No, How to Fish doesn't support split screen on one PC. Up to four players can play online. Here's how to invite friends through Steam.",
   path: "/multiplayer/",
 });
 
@@ -67,16 +67,16 @@ export default function MultiplayerPage() {
       <Breadcrumbs label="Co-op" path="/multiplayer/" />
       <header className="space-y-3">
         <Heading as="h1" color="lure" className="text-3xl sm:text-4xl">
-          How to Fish Crossplay: Can You Play Split Screen?
+          Is How to Fish Split Screen?
         </Heading>
         <p className="text-fg">
           <strong>
-            Steam lists online co-op for up to four players, but no crossplay or split screen.
+            No. How to Fish supports online co-op for up to four players, not split screen.
           </strong>{" "}
-          If you both play on Steam, send a lobby invite. You don&rsquo;t need a crossplay setting.
+          Use separate PCs and send your friend a Steam lobby invite.
         </p>
         <p className="text-fg">
-          That may change. On October 12, 2026 the developers said they&rsquo;re{" "}
+          As for crossplay, on October 12, 2026 the developers said they&rsquo;re{" "}
           <Link href="/console/">porting the game to consoles</Link> &ldquo;in the
           coming months&rdquo;. They haven&rsquo;t said which consoles, or whether
           console and PC players will share lobbies. The <a href="https://store.steampowered.com/app/4001890/">Steam store</a> lists Windows and online co-op, not cross-platform multiplayer.
@@ -85,7 +85,7 @@ export default function MultiplayerPage() {
       </header>
 
       <section id="split-screen" className="space-y-3">
-        <Heading color="sonar" className="text-xl sm:text-2xl">Is How to Fish split screen?</Heading>
+        <Heading color="sonar" className="text-xl sm:text-2xl">Can two players use controllers on one PC?</Heading>
         <SonarPanel className="space-y-2 text-fg">
           <p>
             <strong>No, How to Fish has no split-screen.</strong> There&rsquo;s no local
